@@ -47,6 +47,7 @@
 ### currently cooking
 
 - 🏡 [a cozy pixel-art portfolio](https://github.com/veronicahzh/pixel-portfolio) you walk around in, with every asset hand-drawn
+- 💻 [the Hack the Coast applicant portal](https://github.com/Science-Undergraduate-Society/hack-the-coast-apps) for UBC SUS's hackathon: applicants sign in, fill out an application that autosaves, and organizers review everything in Google Sheets (Next.js + Firebase)
 
 ---
 
