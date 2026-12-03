@@ -4,6 +4,10 @@
 
 <a href="https://linkedin.com/in/veronicazh">linkedin</a>
 
+<br />
+
+<img src="veronica-walk.gif" alt="pixel-art me walking across the page" />
+
 </div>
 
 ---
