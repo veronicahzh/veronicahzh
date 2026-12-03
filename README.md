@@ -39,7 +39,7 @@
 
 | project | what it is |
 |---|---|
-| [**Back to the Bot**](https://github.com/veronicahzh/back-to-the-bot) | a Back to the Future–themed chat app where you time-travel between 1085, 1885, 1999 and 2248. each era's bot only knows what people knew in its year, but behind the retro pixel-art UI it's a real coding agent running on your machine with Claude or ChatGPT (hackathon project) |
+| [**Back to the Bot**](https://github.com/veronicahzh/back-to-the-bot) | a Back to the Future–themed chat app where you time-travel between 1085, 1885, 1999 and 2248. each era's bot only knows what people knew in its year, but behind the retro pixel-art UI it's a real coding agent running on your machine with Claude or ChatGPT (WiCS Vibecode-a-thon 2026) |
 | [**LCD Simulator**](https://github.com/UBC-Solar/firmware_v4/tree/user/veronicahzh/lcd-reverse-engineering/firmware/components/drd/driver) | a desktop simulator for UBC Solar's 128×64 driver display. it runs the real C display code on your computer in an SDL window, so you can design screens without the car. it also has a full-screen pixel editor for drawing each page (drive, faults, warnings, temperature, debug) and exporting it as a bitmap the firmware draws |
 | [**ToneLens**](https://github.com/veronicahzh/ToneLens) | reads the emotional tone of text messages with Gemini, from a live draft or a chat screenshot, so you can see how a message lands before you overthink it (HackCamp 2025) |
 | [**Air Canvas**](https://github.com/veronicahzh/Air-Canvas) | draw in the air with hand gestures over your webcam, using MediaPipe hand tracking and OpenCV |
