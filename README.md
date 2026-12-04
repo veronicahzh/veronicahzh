@@ -53,6 +53,6 @@
 
 <div align="center">
 
-<sub>🐱🐱🐱 supervised by three cats</sub>
+<sub>🐱🐱🐱 supervised by cats</sub>
 
 </div>
